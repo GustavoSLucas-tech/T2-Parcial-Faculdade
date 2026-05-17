@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concessionária Do Guh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🏎️ Concessionária Do Guh</h1>
+    <p>Cadastre e visualize carros esportivos</p>
+  </header>
+
+  <main class="container">
+
+    <section class="form-section">
+      <h2>Cadastrar Carro</h2>
+
+      <form id="formProduto">
+
+        <label for="marca">Marca</label>
+        <input type="text" id="marca" placeholder="Ex: BMW" required>
+
+        <label for="modelo">Modelo</label>
+        <input type="text" id="modelo" placeholder="Ex: M4 Competition" required>
+
+        <label for="ano">Ano</label>
+        <input type="number" id="ano" placeholder="2022" required>
+
+        <label for="preco">Preço</label>
+        <input type="number" id="preco" step="0.01" placeholder="650000" required>
+
+        <button type="submit">Cadastrar Carro</button>
+
+      </form>
+
+      <p id="mensagem"></p>
+    </section>
+
+    <section class="table-section">
+      <h2>🚗 Carros Disponíveis</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Marca</th>
+            <th>Modelo</th>
+            <th>Ano</th>
+            <th>Preço</th>
+          </tr>
+        </thead>
+
+        <tbody id="listaProdutos"></tbody>
+
+      </table>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
